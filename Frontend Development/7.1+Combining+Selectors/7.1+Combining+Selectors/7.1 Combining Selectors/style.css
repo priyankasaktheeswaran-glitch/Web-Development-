@@ -1,0 +1,23 @@
+/* Write your code here: */
+h1,h2{
+    color: blueviolet;
+}
+div >p{
+    color: red;
+}
+.box li{
+    color: blue;
+}
+li.done{
+    color: seagreen;
+}
+ul p.done{
+    color: greenyellow;
+    font-size:3rem ;
+}
+body>p{
+    color: darkviolet;
+}
+body{
+    background-color:blanchedalmond ;
+}
